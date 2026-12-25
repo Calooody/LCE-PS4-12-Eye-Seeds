@@ -2,6 +2,8 @@
 
 ## In the game (PS4 1.95, Classic)
 
+Coordinates are `x y z`. For a portal they are its middle, with `y` at the height of the frames. Use Classic size and a freshly started game.
+
 Open portals from the main list:
 
 | Seed | Biome scale | Portal | Seen |
@@ -17,16 +19,16 @@ Open portals from the main list:
 | `9014708956015509693` | Large | 98 35 -10 | open |
 | `6151868253958129684` | Large | -123 28 125 | 12 eyes |
 
-**A seed from the main list that was closed:** `-8783380524135940406` (Medium, 92 21 28) had 0 eyes. Water deleted the staircase next to the portal room. The brick pattern in the screenshot shows it: 31 of 31 bricks in the portal chunk match a count without that staircase. It stays in the list as an example of the "not always" seeds.
+**A seed from the main list that was closed:** `-8783380524135940406` (Medium, portal at 92 21 28) had 0 eyes. Water deleted the staircase next to the portal room. The brick pattern in the screenshot shows it: 31 of 31 bricks in the portal chunk match a count without that staircase. It stays in the list as an example of the "not always" seeds.
 
 Other tests that failed and led to a better simulation:
 
-| Seed | Seen | What was missing |
-|---|---|---|
-| `-5874953203393263891` Medium | closed | underwater caves |
-| `-8798955219640754308` Medium | closed | caves were one block too low |
-| `4709164088675943829` Medium | closed | cave and terrain rules |
-| `-974422623411405867` Small | closed, wrong eye count | a lake that deletes a mineshaft piece |
+| Seed | Biome scale | Portal | Seen | What was missing |
+|---|---|---|---|---|
+| `-5874953203393263891` | Medium | -124 29 119 | closed | underwater caves |
+| `-8798955219640754308` | Medium | 53 35 100 | closed | caves were one block too low |
+| `4709164088675943829` | Medium | 96 16 0 | closed, 0 eyes | cave and terrain rules |
+| `-974422623411405867` | Small | 11 33 5 | closed, 0 eyes (1 was predicted) | a lake that deletes a mineshaft piece. The lake is on the surface at x 0 z -6 |
 
 ## Against the game's own code
 
@@ -39,6 +41,7 @@ Parts of the search were compared with results of the game's own program:
 | Stronghold rooms | over 100,000 | 0 |
 | Stronghold positions | 241,318 | 0 |
 | Village pieces, height | 32,220 | 0 |
+| Chunks with caves and ravines, every block | 5,335 | 0 |
 
 ## Against an older list
 

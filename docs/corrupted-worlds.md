@@ -20,8 +20,14 @@ Close the game completely and start it again before you make the world.
 
 ## Evidence
 
-- `-8560337101245623921` (Small): the corrupted world had its portal at 4 -1, exactly where one of the turned strongholds puts it. The normal world had it at -4 -4, as predicted.
-- `-9222572416879413560` (Small): a library stood where the turned stronghold has one, and there was no portal room.
+Coordinates are `x y z`. For a portal they are its middle, with `y` at the height of the frames. Use Classic size and a freshly started game.
+
+| Seed (Small) | Normal world | Corrupted world that was seen |
+|---|---|---|
+| `-8560337101245623921` | Portal at -4 39 -4, 0 eyes | Portal at 4 42 -1, 1 eye. One of the turned strongholds has it exactly there |
+| `-9222572416879413560` | Portal should be at 2 24 1 | A library stands there. The turned stronghold has its portal room at x 58 to 73, z 42 to 52 instead (predicted, not visited) |
+
+So if you find another room where the portal should be, the world is corrupted.
 
 Not tested on purpose yet: load a world with a warm ocean first and then a known seed without closing the game.
 

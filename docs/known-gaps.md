@@ -26,4 +26,4 @@ Temples, ruins, shipwrecks, outposts and mansions close to the portal are not pa
 ## Open questions
 
 - How exactly filling and building chunks overlap on a real console. The number 1.2 to 1.4 comes from ten worlds.
-- `-3197353226585123080` (Small) should open when you come over -200,400. In the game it stayed closed. A better model says only 4 of 32 directions open it.
+- `-3197353226585123080` (Small), portal at -21 29 -40. An early model said it opens when you first go to x -200 z 400 and then to the portal. In the game it stayed closed with 3 eyes, at x z: -22 -42, -20 -42 and -23 -41. A better model says only 4 of 32 directions open it. Nobody has seen it open yet.

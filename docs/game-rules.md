@@ -2,6 +2,8 @@
 
 Read from the program of PS4 1.95. Numbers like `0x68c130` are places in the program's code, for people who want to check. "Seen in the game" means it was confirmed on a console.
 
+Coordinates are `x y z`. For a portal they are its middle, with `y` at the height of the frames. Use Classic size and a freshly started game.
+
 ## What decides the eyes
 
 Every chunk has one random generator. Structures are built in this order: mineshaft, village, stronghold, temples, then lakes, dungeons and decoration (`0x508bb0`).
@@ -34,20 +36,43 @@ The liquid can come from an ocean, a flooded cave, a lake or a single spring in 
 
 A portal room can lie across a chunk border. Every chunk rolls its own eyes and lights its own part of the portal. If one chunk gets a full set, its part is lit, even when the frames in the next chunk are empty.
 
-Seen in the game: `-9222150349193320009` (Small) and `250295790395262217` (Medium) are open with 9 eyes.
+Try it yourself:
+
+| Seed | Biome scale | Portal | What you should see |
+|---|---|---|---|
+| `-9222150349193320009` | Small | 1 42 4 | Open with 9 eyes. The 3 frames on the west side (x -1, z 3 to 5) are empty, they are in the next chunk |
+| `250295790395262217` | Medium | 68 36 -127 | Open with 9 eyes. The 3 frames on the north side (z -129, x 67 to 69) are empty, they are in the next chunk |
 
 ## Where the stronghold goes
 
 - PS4 1.95 makes up to **30 tries** to find a place in a good biome, each with a new angle (`0x68c130`).
-- If all 30 fail, it uses the last chunk it tried. Seen in the game with seed 521 (Large).
+- If all 30 fail, it uses the last chunk it tried. Seen in the game: seed `521`, Large, has its portal room at -38 53 45, which is where that rule puts it.
 - The Wii U version uses 10 tries and a different rule for the angle. That is one reason why Wii U lists don't always work on PS4.
 
-## Differences to common seed tools
+## Details that are easy to get wrong
 
-Found while comparing with the game's code:
+A seed tool that misses one of these gets the wrong number of rolls for some portals.
 
-- Caves of 1.95 are one block higher than usually simulated, and they stop when their start is in an ocean.
-- Underwater caves and ravines exist and reach strongholds.
-- Oceans: 1.95 does not turn warm or frozen ocean into lukewarm or cold next to land. Java 1.13 does.
+### Caves
+
+- Caves are **one block higher** than Seedra placed them for this version when this project started (`0x3deb80`).
+- An ocean stops caves in two ways: a tunnel that **starts** under an ocean ends at once, and a part of a tunnel that **runs** under an ocean carves nothing.
+- Underwater caves and ravines exist, and they reach strongholds.
+
+This comes from the game's code, not from screenshots. The search's caves and ravines were compared block by block with the ones the game's own code makes: **0 of 5,335 chunks were different**.
+
+### Biomes
+
+- Warm and frozen oceans stay warm and frozen right up to the land (`0x4d8580`).
 - Bamboo jungle changes where strongholds and jungle temples can be.
-- Village buildings use the chunk's rolls for their foundation (`0x556910`). Seen in the game with `4005952574595332905` (Large) and `-8136896783083900712` (Small).
+
+### Villages
+
+The blocks of a village building don't touch the chunk's rolls, but the **foundation** under it does: one roll for each column whose lowest block is not air (`0x556910`). So a lamp post in the portal's chunk is enough to change the eyes.
+
+To see it, go to these portals. A tool that leaves the foundations out predicts the last column:
+
+| Seed | Biome scale | Portal | What you should see | Without foundations |
+|---|---|---|---|---|
+| `4005952574595332905` | Large | 79 30 6 | 5 eyes, and only 3 portal blocks lit: x 80, z 5 to 7 | 4 eyes, nothing lit |
+| `-8136896783083900712` | Small | -47 29 78 | 6 eyes, all 9 portal blocks lit | 0 eyes, nothing lit |
