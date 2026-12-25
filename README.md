@@ -38,6 +38,8 @@ seed,x,y,z,rule
 -7778321126543051295,45,29,-59,usually-open
 ```
 
+This example is from the **Small** list: go to x 45, z -59 and dig down to about y 29. You should see an open portal with all 12 eyes.
+
 - `x y z` is the middle of the portal. `y` is the height of the portal frames.
 - `rule` says what the portal needs:
 
