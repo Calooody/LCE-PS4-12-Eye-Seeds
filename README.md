@@ -4,8 +4,6 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 
 > **Only for PS4 version 1.95, Classic world size.** Other versions, other consoles and other world sizes give different results.
 
-"12 eye" is the usual name for these seeds. What counts here is that the portal is lit. Some portals show fewer than 12 eyes and are still open, see [game rules](docs/game-rules.md#why-a-portal-can-be-open-without-12-eyes).
-
 ## Progress
 
 This table only changes when a whole step is finished.
@@ -28,8 +26,6 @@ The lists are too big for the normal file view, so they are under **[Releases](h
 | Medium | 23,550,922 | 530,091 |
 | Large | 23,681,357 | 507,481 |
 | **Total** | **70,673,445** | **1,619,140** |
-
-Want a quick look first? [`samples/`](samples) has 1,000 random seeds from each main list.
 
 ## Format
 
