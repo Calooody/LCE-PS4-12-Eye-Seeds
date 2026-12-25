@@ -20,7 +20,7 @@ This table only changes when a whole step is finished.
 
 ## Download
 
-The lists are too big for the normal file view, so they are under **[Releases](../../releases)**.
+The lists are too big for the normal file view, so they are under **[Releases](https://github.com/Calooody/LCE-PS4-12-Eye-Seeds/releases/tag/level-0)**.
 
 | Biome scale | Main list | Unsure list |
 |---|---:|---:|
