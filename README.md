@@ -12,7 +12,7 @@ This table only changes when a whole step is finished.
 
 | Step | What it adds | Status |
 |---|---|---|
-| **Level 0** | Seeds where the simple count already fits. By far the biggest part | ✅ **Done: 70,673,445 seeds** + 1,619,140 unsure |
+| **Level 0** | Seeds where the simple count already fits. By far the biggest part | ✅ **Done: 70,673,445 seeds** + 1,619,140 [unsure](#what-does-unsure-mean) |
 | **Level 1** | Seeds that need a mineshaft or an unusual cave to fit | 🔄 Running |
 | **Level 2** | Rarer cases of the same kind | 🔄 Running |
 | **Villages** | Portals that share a chunk with a village | 🔄 Running |
@@ -22,7 +22,7 @@ This table only changes when a whole step is finished.
 
 The lists are too big for the normal file view, so they are under **[Releases](https://github.com/Calooody/LCE-PS4-12-Eye-Seeds/releases/tag/level-0)**.
 
-| Biome scale | Main list | Unsure list |
+| Biome scale | Main list | [Unsure list](#what-does-unsure-mean) |
 |---|---:|---:|
 | Small | 23,441,166 | 581,568 |
 | Medium | 23,550,922 | 530,091 |
@@ -43,12 +43,32 @@ This example is from the **Small** list: go to x 45, z -59 and dig down to about
 - `x y z` is the middle of the portal. `y` is the height of the portal frames.
 - `rule` says what the portal needs:
 
-| Rule | Meaning |
-|---|---|
-| `usually-open` | Main list. The simple count opens it. **Not a promise**, see below |
-| `portal-chunk-first` | Opens if the portal's chunk loads before water deletes a nearby room. Mostly depends on the way you come |
-| `water-removes-room` | Opens only if water deletes a room first |
-| `iceberg-nearby`, `mineshaft-nearby`, `not-confirmed` | An early check said open, a better one could not confirm it. Kept so nothing gets lost |
+| Rule | List | Meaning |
+|---|---|---|
+| `usually-open` | Main | The simple count opens it. **Not a promise**, see below |
+| `portal-chunk-first` | Unsure | Opens if the portal's chunk loads before water deletes a nearby room |
+| `water-removes-room` | Unsure | Opens only if water deletes a room before the portal's chunk loads |
+| `iceberg-nearby`, `mineshaft-nearby`, `not-confirmed` | Unsure | An early check said open, a better one could not confirm it |
+
+## What does "unsure" mean?
+
+There are two kinds.
+
+**1. It can open, but not every time: 1,603,734 seeds (99 % of the unsure list).**
+These are `portal-chunk-first` and `water-removes-room`. Whether the portal is open depends on which chunk loads first, so on the direction you come from, or on luck near the spawn. **Not known for each seed:** which directions work and how often it opens.
+
+159 of them were simulated from 8 directions:
+
+| Result | Seeds |
+|---|---:|
+| Open from some directions | 145 (91 %) |
+| Open from all 8 | 2 (1 %) |
+| Open from none of the 8 | 12 (8 %) |
+
+**2. It may not open at all: 15,406 seeds (1 %).**
+These are `iceberg-nearby`, `mineshaft-nearby` and `not-confirmed`. They were kept so that no open portal gets lost.
+
+If you just want a seed that works, use the main list.
 
 ## How sure is the main list?
 
