@@ -76,7 +76,7 @@ Not every seed was simulated completely. **360 random seeds** from the main list
 | Open sometimes, depending on the world or the way you come | 44 (12 %) |
 | Never open | 8 (2 %) |
 
-On average a seed from the main list was open in about **94 %** of the simulated tries. So check a seed in the game before you use it for a run.
+On average a seed from the main list was open in about **94 %** of the simulated tries. The reason is the chunks next to the portal: things in them, like water from a spring, can change the stronghold and close the portal. Often it depends on which chunk loads first, see [loading order](docs/loading-order.md).
 
 ## How to use a seed
 
