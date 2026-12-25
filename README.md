@@ -2,7 +2,7 @@
 
 Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) where the **End portal is already open** when you find it.
 
-> **Only for PS4 version 1.95, Classic world size.** Other versions, other consoles and other world sizes may give different results.
+> **Only for PS4 version 1.95, Classic world size.** Other versions and other consoles may give different results.
 
 ## Progress
 
