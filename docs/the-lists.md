@@ -1,0 +1,55 @@
+# The lists
+
+There are 9 files, one per list and biome scale. Each line is `seed,x,y,z,rule`. The `rule` says why the seed is in its list.
+
+## Main
+
+| Rule | Meaning | Small | Medium | Large |
+|---|---|---:|---:|---:|
+| `usually-open` | The simple count opens it. **Not a promise** | 24,021,705 | 24,092,891 | 24,212,006 |
+| `village` | A village is in the way and the count still fits. Open in only about 28 % of the simulated tries | 936,572 | 909,299 | 1,011,692 |
+| **Total** | | **24,958,277** | **25,002,190** | **25,223,698** |
+
+## Unsure
+
+| Rule | Meaning | Small | Medium | Large |
+|---|---|---:|---:|---:|
+| `portal-chunk-first` | Opens if the portal's chunk loads before water deletes a nearby room | 588,899 | 540,750 | 520,721 |
+| `water-removes-room` | Opens only if water deletes a room before the portal's chunk loads | 609,032 | 557,822 | 534,586 |
+| `village-portal-chunk-first` | Like `portal-chunk-first`, with a village in the way | 26,876 | 28,307 | 28,289 |
+| `village-water` | Like `water-removes-room`, with a village in the way | 13,870 | 9,566 | 8,064 |
+| `not-confirmed` | An early check said open, a better one could not confirm it | 4,140 | 5,810 | 7,253 |
+| `iceberg-nearby` | An iceberg may change the count | 3,696,275 | 3,553,788 | 3,587,360 |
+| `mineshaft-nearby` | A mineshaft may change the count | 597,124 | 583,949 | 588,918 |
+| `village-decoration` | Opens only if the decoration of the village uses a fitting number of rolls | 4,618,252 | 4,979,096 | 5,529,025 |
+| `village-iceberg` | A village and an iceberg | 20,211 | 12,243 | 9,470 |
+| `village-mineshaft` | A village and a mineshaft | 7,969,544 | 7,668,031 | 8,194,455 |
+| `village-building-near` | A village building close to the portal may change the count | 44,615 | 34,334 | 32,923 |
+| `village-plants-few` | Plants of the village may change the count, few possible cases | 7,298,646 | 7,572,310 | 8,257,933 |
+| `village-plants-many` | The same with many possible cases | 5,136,959 | 5,150,353 | 5,667,540 |
+| **Total** | | **30,624,443** | **30,696,359** | **32,966,537** |
+
+**The first four rules are the best ones here** (3,466,782 seeds). They can really open, but not every time: it depends on which chunk loads first, so on the way you come, or on luck near the spawn. 159 seeds with the first two rules were simulated from 8 directions:
+
+| Result | Seeds |
+|---|---:|
+| Open from some directions | 145 (91 %) |
+| Open from all 8 | 2 (1 %) |
+| Open from none of the 8 | 12 (8 %) |
+
+It is not known for each seed which directions work.
+
+For all other rules here, the exact number of random rolls could not be worked out. How many of them open was not measured.
+
+## Maybe
+
+| Rule | Meaning | Small | Medium | Large |
+|---|---|---:|---:|---:|
+| `lake` | Opens if a lake is made in the right order | 165,649 | 152,299 | 143,145 |
+| `spring` | Opens if water or lava from a spring deletes or changes the right part | 40,367,782 | 40,423,001 | 40,474,827 |
+| `many-cases` | So many possible cases that they were not all tried | 1,424,086 | 1,745,908 | 2,197,245 |
+| `lake-other` | A lake has another effect that could fit | 62,444 | 53,527 | 44,111 |
+| `very-unlikely` | A fitting case exists, but it is very unlikely | 1,153,039 | 1,141,491 | 1,153,045 |
+| **Total** | | **43,173,000** | **43,516,226** | **44,012,373** |
+
+Most of these portals are closed. How many of them open was not measured.

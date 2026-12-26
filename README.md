@@ -2,104 +2,43 @@
 
 Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) where the **End portal is already open** when you find it.
 
-> **Only for PS4 version 1.95, Classic world size.** Other versions and other consoles may give different results.
+**Only for PS4 1.95, Classic world size.** Other versions and consoles may give different results.
 
-## Progress
+| Biome scale | Main | Unsure | Maybe |
+|---|---:|---:|---:|
+| Small | 24,958,277 | 30,624,443 | 43,173,000 |
+| Medium | 25,002,190 | 30,696,359 | 43,516,226 |
+| Large | 25,223,698 | 32,966,537 | 44,012,373 |
 
-This table only changes when a whole step is finished.
+**Download the lists in [Releases](../../releases).**
 
-| Step | What it adds | Status |
-|---|---|---|
-| **Level 0** | Seeds where the simple count already fits. By far the biggest part | ✅ **Done: 70,673,445 seeds** + 1,619,140 [unsure](#what-does-unsure-mean) |
-| **Level 1** | Seeds that need a mineshaft or an unusual cave to fit | 🔄 Running |
-| **Level 2** | Rarer cases of the same kind | 🔄 Running |
-| **Villages** | Portals that share a chunk with a village | 🔄 Running |
-| **Final list** | All steps together, no seed twice, random seeds checked again | ⏳ After the steps above |
-
-## Download
-
-The lists are too big for the normal file view, so they are under **[Releases](https://github.com/Calooody/LCE-PS4-12-Eye-Seeds/releases/tag/level-0)**.
-
-| Biome scale | Main list | [Unsure list](#what-does-unsure-mean) |
-|---|---:|---:|
-| Small | 23,441,166 | 581,568 |
-| Medium | 23,550,922 | 530,091 |
-| Large | 23,681,357 | 507,481 |
-| **Total** | **70,673,445** | **1,619,140** |
+- **Main:** should be open. Of 360 random seeds, 85 % opened every time, 12 % sometimes and 3 % never (simulated with many chunk loading orders). Lines marked `village` (4 % of the list) are much worse: they opened in only about 28 % of the tries.
+- **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly.
+- **Maybe:** mostly closed. Only opens if a lake, a spring or something else near the portal changes it in the right way.
 
 ## Format
 
-```
-seed,x,y,z,rule
--7778321126543051295,45,29,-59,usually-open
-```
+**Columns:** `seed,x,y,z,rule`
 
-This example is from the **Small** list: go to x 45, z -59 and dig down to about y 29. You should see an open portal with all 12 eyes.
+`x y z` is the middle of the portal, `y` is the height of the frames, `rule` says [why the seed is in the list](docs/the-lists.md).
 
-- `x y z` is the middle of the portal. `y` is the height of the portal frames.
-- `rule` says what the portal needs:
+Example from the Small list: `-7778321126543051295,45,29,-59,usually-open`. Go to x 45, z -59 and dig down to about y 29. You should see an open portal with all 12 eyes.
 
-| Rule | List | Meaning |
+Restart the game before you make the world. A warm ocean in a world you played before can [move the stronghold](docs/corrupted-worlds.md).
+
+## What is accounted for
+
+| | Accounted for | Not accounted for |
 |---|---|---|
-| `usually-open` | Main | The simple count opens it. **Not a promise**, see below |
-| `portal-chunk-first` | Unsure | Opens if the portal's chunk loads before water deletes a nearby room |
-| `water-removes-room` | Unsure | Opens only if water deletes a room before the portal's chunk loads |
-| `iceberg-nearby`, `mineshaft-nearby`, `not-confirmed` | Unsure | An early check said open, a better one could not confirm it |
+| **Rolls before the eyes** | 760 to 6,000 | More than 6,000 (extremely rare) |
+| **Mineshafts and caves** | Almost all cases (levels 0, 1 and 2) | The last very few cases (level 3) |
+| **Lakes and springs** | Levels 0 and 1 | Level 2 (very roughly 1.9 million more seeds for "maybe") |
+| **Villages** | Portals with a village in the way | Villages changed by an ocean or mountain (about 6 % of the village seeds), level 2 of the villages, village together with a lake or spring |
+| **Loading order** | Part of the seeds that depend on it, in unsure and maybe | A complete search for seeds that only open from certain directions |
+| **Corrupted worlds** | None | All of them |
 
-## What does "unsure" mean?
+## Details
 
-There are two kinds.
+[The lists](docs/the-lists.md) · [Known gaps](docs/known-gaps.md) · [Tests](docs/tests.md) · [How the search works](docs/how-the-search-works.md) · [Game rules](docs/game-rules.md) · [Loading order](docs/loading-order.md) · [Corrupted worlds](docs/corrupted-worlds.md) · [Ruled out](docs/ruled-out.md)
 
-**1. It can open, but not every time: 1,603,734 seeds (99 % of the unsure list).**
-These are `portal-chunk-first` and `water-removes-room`. Whether the portal is open depends on which chunk loads first, so on the direction you come from, or on luck near the spawn. **Not known for each seed:** which directions work and how often it opens.
-
-159 of them were simulated from 8 directions:
-
-| Result | Seeds |
-|---|---:|
-| Open from some directions | 145 (91 %) |
-| Open from all 8 | 2 (1 %) |
-| Open from none of the 8 | 12 (8 %) |
-
-**2. It may not open at all: 15,406 seeds (1 %).**
-These are `iceberg-nearby`, `mineshaft-nearby` and `not-confirmed`. They were kept so that no open portal gets lost.
-
-If you just want a seed that works, use the main list.
-
-## How sure is the main list?
-
-Not every seed was simulated completely. **360 random seeds** from the main list were:
-
-| Result | Seeds |
-|---|---:|
-| Open every time | 308 (86 %) |
-| Open sometimes, depending on the world or the way you come | 44 (12 %) |
-| Never open | 8 (2 %) |
-
-On average a seed from the main list was open in about **94 %** of the simulated tries. The reason is the chunks next to the portal: things in them, like water from a spring, can change the stronghold and close the portal. Often it depends on which chunk loads first, see [loading order](docs/loading-order.md).
-
-## How to use a seed
-
-1. **Close the game completely and start it again.** A world you played before can change the next one, see [corrupted worlds](docs/corrupted-worlds.md).
-2. Make a new world: **Classic** size, the biome scale of the list, the seed.
-3. Go to `x z` and dig down to about `y`.
-
-If the portal is close to the spawn, it can be open in one world and closed in the next one **with the same seed**. See [loading order](docs/loading-order.md).
-
-## Not searched
-
-Corrupted worlds, seeds that only open from certain directions, very rare counts, and villages changed by an ocean or mountain. The full list is in [known gaps](docs/known-gaps.md).
-
-## Research
-
-| Page | What it is about |
-|---|---|
-| [How the search works](docs/how-the-search-works.md) | From 2^64 seeds to this list |
-| [Game rules](docs/game-rules.md) | What decides the eyes, with the places in the game's code |
-| [Loading order](docs/loading-order.md) | Why one seed can be open and closed |
-| [Corrupted worlds](docs/corrupted-worlds.md) | The bug that moves strongholds |
-| [Tests](docs/tests.md) | What was checked, in the game and by computer |
-| [Known gaps](docs/known-gaps.md) | What is missing or not certain |
-| [Ruled out](docs/ruled-out.md) | Ideas that turned out wrong |
-
-No game files and no game code are in this repository. Parts of the search use the open source library Seedra.
+Parts of the search use the open source library Seedra.

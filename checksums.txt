@@ -1,6 +1,9 @@
-58d252c471f134c8060ea7471f9d2d8fd3a4b2e894409bc75620edfc785e2763 *lce-ps4-1.95-classic-large-unsure.zip
-1c405d7b0d5698c2167f924d8b473f63256850bd351fe8d52171955096277d64 *lce-ps4-1.95-classic-large.zip
-e4dad6aac8299d16cbb1adc2b2a5e339415d345580458e71e22fa80790852749 *lce-ps4-1.95-classic-medium-unsure.zip
-33923c02d356645f608bbb255c6f1d42d8536098fa50ff17eb7cbe02657f5c40 *lce-ps4-1.95-classic-medium.zip
-278bd7a9e031ae197d25884eb28a6f902a57fa13b19e5cdfb9a79ef1211fa859 *lce-ps4-1.95-classic-small-unsure.zip
-85c75c63f96a25106393ef3b6425be09ec9d0f6028706678bf8aaaeac3b47b64 *lce-ps4-1.95-classic-small.zip
+f6395425226ccc959fc2d37465a2bf3e83eae4fbf6c86f545caac075afa61d9d *ps4-1.95-classic-large-main.zip
+a1808de14337d662a2506d1b2833617bd046ebb56dfb5ad433b079b30f395338 *ps4-1.95-classic-large-maybe.zip
+129f0eff7a4fb123c4c13d03879725b75fb40d2258fa9cfa72de8d1adc10a55a *ps4-1.95-classic-large-unsure.zip
+1e67483c80f70b2f67f4a6c5251cf742339919219365b32c482819ad7c24d58d *ps4-1.95-classic-medium-main.zip
+dc3aa0069a4b5fc60b8351754d192dae3eff7f8b6c1e72811298c98f500099f1 *ps4-1.95-classic-medium-maybe.zip
+d02723b4798cac633d3f99a52d77b8c5853681680cbe33f55686de8b2e0cc048 *ps4-1.95-classic-medium-unsure.zip
+4c8dcefd4a6c625501a14b7751c5da5cf97fdf1d7d2df041a3ee3e9bd7879d73 *ps4-1.95-classic-small-main.zip
+74b88cdb526d3a8679b32f1fc1ddc4209a6638b0fa9f89b833919f3c870da357 *ps4-1.95-classic-small-maybe.zip
+105d5841c2493fc99f7c9eb6d1c3993cddaeeab3205687e81e3411b9425e6b27 *ps4-1.95-classic-small-unsure.zip

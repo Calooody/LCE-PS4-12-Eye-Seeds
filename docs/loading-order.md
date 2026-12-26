@@ -19,7 +19,7 @@ The game loads chunks within 16 chunks of the player, **closest first** (`0xcbf0
 
 Make a new world for each try, because chunks that were loaded once stay as they are.
 
-Seeds like these are **not in the lists yet**. The first check for them looked at too few chunks, so its results are not used.
+Seeds like these are **only partly in the lists**: some are in unsure and maybe, but there was no complete search for them.
 
 ## Near the spawn: luck
 
@@ -41,4 +41,4 @@ From ten worlds, filling a chunk seems to take about 1.2 to 1.4 times as long as
 
 ## How common is it?
 
-Of 360 random seeds from the main list, 308 opened every time, 44 sometimes and 8 never.
+Of 360 random seeds from the main list, 305 opened every time, 45 sometimes and 10 never.

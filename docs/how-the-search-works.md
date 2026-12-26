@@ -23,10 +23,10 @@ The levels only sort the work. Nothing is thrown away between them.
 
 - **Level 0:** no mineshaft trouble, and the number of rolls is exactly what the known caves give.
 - **Level 1 and 2:** a mineshaft, a deleted room or an unusual cave has to help.
-- **Level 3:** everything that is left. Needs weeks and adds very little.
+- **Level 3:** everything that is left. It adds very little and was not searched.
 
 In a test with 25,425 portal chunks of simulated worlds, 98.9 % were level 0 and none was missed.
 
 ## Rule of the project
 
-**No false negatives.** When a check could not decide, the seed stayed in and got a mark. That is why there is an unsure list.
+**No false negatives.** When a check could not decide, the seed stayed in and got a mark. That is why there are an unsure and a maybe list.

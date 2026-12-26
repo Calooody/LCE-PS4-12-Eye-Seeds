@@ -50,7 +50,23 @@ A public Wii U list for Small biomes has 13,659,219 seeds, all with exactly 760 
 - The first stage was compared where it was finished at that time: 51,278 of 51,278 found.
 - Nine later cases were not kept. On all nine the first try for the stronghold fails, and the Wii U and the PS4 go on differently from there.
 
+## Rejected seeds
+
+Random rejected candidates were built with the game's own code to see if the search throws away open portals.
+
+| Part | Rejected candidates | Open | Reason |
+|---|---:|---:|---|
+| Level 0 | 10,451 | 203 | 22 were already in a list, 181 open because of a lake or spring |
+| Level 1 | 39,535 | 56 | 43 were already in a list, 11 open because of a lake or spring, 2 because of single blocks from a neighbour chunk |
+| Level 2 | 24,000 | 39 | 1 was already in a list, 37 open because of a lake or spring, 1 not explained |
+| Villages | 24,000 | 0 | |
+
+The lake and spring check was run for level 0 and level 1, but not for level 2. See [known gaps](known-gaps.md).
+
 ## The published files
 
 - Every line was read again: right order, no seed twice in the same list, valid numbers.
 - The portal position was worked out again for every seed. It was in the expected chunk for all of them.
+- No seed is in two lists of the same biome scale.
+- All 72,292,585 seeds of the older level 0 lists are in the new lists, at the same position.
+- 360 random main list seeds were simulated with many loading orders: 305 always open, 45 sometimes, 10 never.
