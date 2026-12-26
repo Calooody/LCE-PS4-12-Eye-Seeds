@@ -59,9 +59,9 @@ This comes from the game's code, not from screenshots. The search's caves and ra
 
 The blocks of a village building don't touch the chunk's rolls, but the **foundation** under it does: one roll for each column whose lowest block is not air (`0x556910`). So a lamp post in the portal's chunk is enough to change the eyes.
 
-To see it, go to these portals. A tool that leaves the foundations out predicts the last column:
+These two portals only light because of the new villages. In versions before Village & Pillage they shouldn't light:
 
-| Seed | Biome scale | Portal | What you should see | Without foundations |
-|---|---|---|---|---|
-| `4005952574595332905` | Large | 79 30 6 | 5 eyes, and only 3 portal blocks lit: x 80, z 5 to 7 | 4 eyes, nothing lit |
-| `-8136896783083900712` | Small | -47 29 78 | 6 eyes, all 9 portal blocks lit | 0 eyes, nothing lit |
+| Seed | Biome scale | Portal | What you should see on 1.95 |
+|---|---|---|---|
+| `4005952574595332905` | Large | 79 30 6 | 5 eyes, and only 3 portal blocks lit: x 80, z 5 to 7 |
+| `-8136896783083900712` | Small | -47 29 78 | 6 eyes, all 9 portal blocks lit |
