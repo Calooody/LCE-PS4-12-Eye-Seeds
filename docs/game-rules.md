@@ -35,7 +35,7 @@ The liquid can come from an ocean, a flooded cave, a lake or a single spring in 
 ## Where the stronghold goes
 
 - PS4 1.95 makes up to **30 tries** to find a place in a good biome, each with a new angle (`0x68c130`).
-- If all 30 fail, it uses the last chunk it tried. Seen in the game: seed `521`, Large, has its portal room at -38 53 45, which is where that rule puts it.
+- If all 30 fail, it uses the last chunk it tried.
 - The Wii U version uses 10 tries and a different rule for the angle. That is one reason why Wii U lists don't always work on PS4.
 
 ## Details that are easy to get wrong
