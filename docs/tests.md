@@ -55,7 +55,7 @@ Random rejected candidates were built with the game's own code to see if the sea
 |---|---:|---:|---|
 | Level 0 | 10,451 | 203 | 22 were already in a list, 181 open because of a lake or spring |
 | Level 1 | 39,535 | 56 | 43 were already in a list, 11 open because of a lake or spring, 2 because of single blocks from a neighbour chunk |
-| Level 2 | 24,000 | 39 | 1 was already in a list, 37 open because of a lake or spring, 1 not explained |
+| Level 2 | 24,000 | 39 | 1 was already in a list, 37 open because of a lake or spring, 1 because of a chain reaction over several chunks |
 | Villages | 24,000 | 0 | |
 
 The lake and spring check was run for level 0 and level 1, but not for level 2. See [known gaps](known-gaps.md).
