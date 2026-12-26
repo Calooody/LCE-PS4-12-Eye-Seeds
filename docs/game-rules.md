@@ -8,7 +8,7 @@ Coordinates are `x y z`. For a portal they are its middle, with `y` at the heigh
 
 Every chunk has one random generator. Structures are built in this order: mineshaft, village, stronghold, temples, then lakes, dungeons and decoration (`0x508bb0`).
 
-The portal room first uses **760 rolls** for its walls (`0x6b8830`) and then **12 rolls** for the eyes. Each frame has a 10 % chance. Whatever used rolls earlier in the same chunk moves the eyes to other numbers, so one small change gives a completely different portal.
+The portal room first uses **760 rolls** for its walls (`0x6b8830`) and then **12 rolls** for the eyes. Each frame has a 10% chance. Whatever used rolls earlier in the same chunk moves the eyes to other numbers, so one small change gives a completely different portal.
 
 ### What uses rolls before the eyes
 

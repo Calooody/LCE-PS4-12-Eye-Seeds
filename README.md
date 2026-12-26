@@ -12,8 +12,8 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 
 **Download the lists in [Releases](../../releases).**
 
-- **Main:** should be open. Of 343 random seeds, 89 % opened every time, 10 % sometimes and 1 % never (simulated with many chunk loading orders).
-- **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10 % opened every time, 57 % sometimes and 34 % never.
+- **Main:** should be open. Of 343 random seeds, 89% opened every time, 10% sometimes and 1% never (simulated with many chunk loading orders).
+- **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10% opened every time, 57% sometimes and 34% never.
 - **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly.
 - **Maybe:** mostly closed. Only opens if a lake, a spring or something else near the portal changes it in the right way.
 
@@ -34,7 +34,7 @@ Restart the game before you make the world. A warm ocean in a world you played b
 | **Rolls before the eyes** | 760 to 6,000 | More than 6,000 (extremely rare) |
 | **Mineshafts and caves** | Easy, rare and very rare cases ([levels 0, 1 and 2](docs/how-the-search-works.md#levels)) | Cases that should be impossible, unless a neighbour chunk does something unusual ([level 3](docs/how-the-search-works.md#levels)) |
 | **Lakes and springs** | Levels 0 and 1 | Level 2 (very roughly 1.9 million more seeds for "maybe") |
-| **Villages** | Portals with a village in the way | Villages changed by an ocean or mountain (about 6 % of the village seeds), level 2 of the villages, village together with a lake or spring |
+| **Villages** | Portals with a village in the way | Villages changed by an ocean or mountain (about 6% of the village seeds), level 2 of the villages, village together with a lake or spring |
 | **Loading order** | Part of the seeds that depend on it, in unsure and maybe | A complete search for seeds that only open from certain directions |
 | **Corrupted worlds** | None | All of them |
 

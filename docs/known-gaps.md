@@ -4,8 +4,8 @@ What is missing or not certain. If you want to continue this project, start here
 
 ## The lists
 
-- **Not every seed was simulated completely.** In a test of 343 random seeds from the main list 89 % opened every time, 10 % sometimes and 1 % never. The seeds are not sorted by this.
-- **The village lists** are much less certain: 167 of their seeds were open in about 28 % of the tries, 56 never opened.
+- **Not every seed was simulated completely.** In a test of 343 random seeds from the main list 89% opened every time, 10% sometimes and 1% never. The seeds are not sorted by this.
+- **The village lists** are much less certain: 167 of their seeds were open in about 28% of the tries, 56 never opened.
 - Springs and lakes of neighbour chunks can still close a portal of the main list.
 - Some seeds have a warm ocean near the spawn and may corrupt themselves. They are not marked.
 
@@ -20,7 +20,7 @@ What is missing or not certain. If you want to continue this project, start here
 | Corrupted worlds | Three more strongholds per seed. Probably as many open portals as in the normal lists, for each of the three |
 | Level 3 | Very few seeds for a lot of work |
 | More than 6,000 rolls before the eyes | Extremely rare |
-| Villages changed by an ocean or mountain | About 6 % of all village seeds. The lower 48 bits of the seed can't show them, so they need another search |
+| Villages changed by an ocean or mountain | About 6% of all village seeds. The lower 48 bits of the seed can't show them, so they need another search |
 | Level 2 of the village seeds | Not measured |
 | Village together with a spring, lake or dungeon | Not measured |
 

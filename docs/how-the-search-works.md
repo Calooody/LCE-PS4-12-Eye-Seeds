@@ -25,7 +25,7 @@ A portal is open when the game uses exactly the right number of random rolls bef
 - **Level 1 and 2:** the number only fits if a mineshaft, a deleted room or an unusual cave changes it. Level 2 has the less likely cases.
 - **Level 3:** the number should be impossible with the rooms, mineshafts, caves and water that are known. It could only fit if something unusual happens, for example a lake, a spring or a dungeon in a neighbour chunk. Very few open portals are expected here, so it was not searched.
 
-In a test with 25,425 portal chunks of simulated worlds, 98.9 % were level 0 and none was missed.
+In a test with 25,425 portal chunks of simulated worlds, 98.9% were level 0 and none was missed.
 
 ## Rule of the project
 

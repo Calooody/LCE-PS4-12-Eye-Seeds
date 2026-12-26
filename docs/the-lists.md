@@ -8,7 +8,7 @@ There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`
 |---|---|---:|---:|---:|
 | `usually-open` | The simple count opens it. **Not a promise** | 24,021,705 | 24,092,891 | 24,212,006 |
 
-343 random seeds were simulated with many loading orders: 304 always open, 35 sometimes, 4 never. On average open in about 96 % of the tries.
+343 random seeds were simulated with many loading orders: 304 always open, 35 sometimes, 4 never. On average open in about 96% of the tries.
 
 ## Villages
 
@@ -16,7 +16,7 @@ There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`
 |---|---|---:|---:|---:|
 | `village` | A village is in the way and the count still fits | 936,572 | 909,299 | 1,011,692 |
 
-167 random seeds were simulated: 16 always open, 95 sometimes, 56 never. On average open in about 28 % of the tries.
+167 random seeds were simulated: 16 always open, 95 sometimes, 56 never. On average open in about 28% of the tries.
 
 ## Unsure
 
@@ -41,9 +41,9 @@ There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`
 
 | Result | Seeds |
 |---|---:|
-| Open from some directions | 145 (91 %) |
-| Open from all 8 | 2 (1 %) |
-| Open from none of the 8 | 12 (8 %) |
+| Open from some directions | 145 (91%) |
+| Open from all 8 | 2 (1%) |
+| Open from none of the 8 | 12 (8%) |
 
 It is not known for each seed which directions work.
 
