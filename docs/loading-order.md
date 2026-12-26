@@ -41,4 +41,4 @@ From ten worlds, filling a chunk seems to take about 1.2 to 1.4 times as long as
 
 ## How common is it?
 
-Of 360 random seeds from the main list, 305 opened every time, 45 sometimes and 10 never.
+Of 343 random seeds from the main list, 304 opened every time, 35 sometimes and 4 never.

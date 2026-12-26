@@ -1,14 +1,22 @@
 # The lists
 
-There are 9 files, one per list and biome scale. Each line is `seed,x,y,z,rule`. The `rule` says why the seed is in its list.
+There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`. The `rule` says why the seed is in its list.
 
 ## Main
 
 | Rule | Meaning | Small | Medium | Large |
 |---|---|---:|---:|---:|
 | `usually-open` | The simple count opens it. **Not a promise** | 24,021,705 | 24,092,891 | 24,212,006 |
-| `village` | A village is in the way and the count still fits. Open in only about 28 % of the simulated tries | 936,572 | 909,299 | 1,011,692 |
-| **Total** | | **24,958,277** | **25,002,190** | **25,223,698** |
+
+343 random seeds were simulated with many loading orders: 304 always open, 35 sometimes, 4 never. On average open in about 96 % of the tries.
+
+## Villages
+
+| Rule | Meaning | Small | Medium | Large |
+|---|---|---:|---:|---:|
+| `village` | A village is in the way and the count still fits | 936,572 | 909,299 | 1,011,692 |
+
+167 random seeds were simulated: 16 always open, 95 sometimes, 56 never. On average open in about 28 % of the tries.
 
 ## Unsure
 

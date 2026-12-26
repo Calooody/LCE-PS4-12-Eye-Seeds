@@ -4,8 +4,8 @@ What is missing or not certain. If you want to continue this project, start here
 
 ## The lists
 
-- **Not every seed was simulated completely.** In a test of 360 random seeds from the main list 85 % opened every time, 12 % sometimes and 3 % never. The seeds are not sorted by this.
-- **Village seeds** in the main list are much less certain: 167 of them were open in about 28 % of the tries, 56 never opened.
+- **Not every seed was simulated completely.** In a test of 343 random seeds from the main list 89 % opened every time, 10 % sometimes and 1 % never. The seeds are not sorted by this.
+- **The village lists** are much less certain: 167 of their seeds were open in about 28 % of the tries, 56 never opened.
 - Springs and lakes of neighbour chunks can still close a portal of the main list.
 - Some seeds have a warm ocean near the spawn and may corrupt themselves. They are not marked.
 

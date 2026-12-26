@@ -68,5 +68,4 @@ The lake and spring check was run for level 0 and level 1, but not for level 2. 
 - Every line was read again: right order, no seed twice in the same list, valid numbers.
 - The portal position was worked out again for every seed. It was in the expected chunk for all of them.
 - No seed is in two lists of the same biome scale.
-- All 72,292,585 seeds of the older level 0 lists are in the new lists, at the same position.
-- 360 random main list seeds were simulated with many loading orders: 305 always open, 45 sometimes, 10 never.
+- 343 random main list seeds were simulated with many loading orders: 304 always open, 35 sometimes, 4 never. Of 167 village seeds 16 always, 95 sometimes, 56 never.
