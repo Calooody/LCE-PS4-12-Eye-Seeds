@@ -32,17 +32,6 @@ If a room touches water or lava when it is built, the game **removes the room fo
 
 The liquid can come from an ocean, a flooded cave, a lake or a single spring in a **neighbour chunk**. This is the main reason why the order of the chunks matters. Seen in the game several times.
 
-## Why a portal can be open without 12 eyes
-
-A portal room can lie across a chunk border. Every chunk rolls its own eyes and lights its own part of the portal. If one chunk gets a full set, its part is lit, even when the frames in the next chunk are empty.
-
-Try it yourself:
-
-| Seed | Biome scale | Portal | What you should see |
-|---|---|---|---|
-| `-9222150349193320009` | Small | 1 42 4 | Open with 9 eyes. The 3 frames on the west side (x -1, z 3 to 5) are empty, they are in the next chunk |
-| `250295790395262217` | Medium | 68 36 -127 | Open with 9 eyes. The 3 frames on the north side (z -129, x 67 to 69) are empty, they are in the next chunk |
-
 ## Where the stronghold goes
 
 - PS4 1.95 makes up to **30 tries** to find a place in a good biome, each with a new angle (`0x68c130`).
