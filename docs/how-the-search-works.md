@@ -12,7 +12,7 @@ There are 2^64 seeds, far too many to try one by one. The search goes backwards:
 
 ## Numbers
 
-- Portal chunks looked at: 53 x 53 = 2,809, all chunks from -26 to 26.
+- Portal chunks looked at: 53 x 53 = 2,809, all chunks from -26 to 26. The outermost ones never had a portal in level 0.
 - Rolls before the eyes: 760 to 5,000, plus an extra pass from 5,001 to 6,000. 760 is the smallest possible number because the portal room's own walls always use 760.
 - 298 different states of the random generator give an open portal. Found by trying all 2^48.
 - Level 0 had 98,489,436 candidates for the three biome scales together.

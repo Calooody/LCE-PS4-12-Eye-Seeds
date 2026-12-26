@@ -33,7 +33,7 @@ Restart the game before you make the world. A warm ocean in a world you played b
 |---|---|---|
 | **Rolls before the eyes** | 760 to 6,000 | More than 6,000 (extremely rare) |
 | **Mineshafts and caves** | Easy, rare and very rare cases ([levels 0, 1 and 2](docs/how-the-search-works.md#levels)) | Cases that should be impossible, unless a neighbour chunk does something unusual ([level 3](docs/how-the-search-works.md#levels)) |
-| **Lakes and springs** | Level 0 and almost all of level 1 | Level 2 (very roughly 1.9 million more seeds for "maybe") and a leftover group of [late cases](docs/known-gaps.md) |
+| **Lakes and springs** | Level 0 and most of level 1 | Level 2 (very roughly 1.9 million more seeds for "maybe") and a leftover group of [late cases](docs/known-gaps.md) |
 | **Villages** | Portals with a village in the way | Villages changed by an ocean or mountain (about 6% of the village seeds), level 2 of the villages, village together with a lake or spring |
 | **Other structures near the portal** | Mineshafts and villages | Temples, ruins, shipwrecks, outposts and mansions are not part of all checks |
 | **Loading order** | Part of the seeds that depend on it, in unsure and maybe | A complete search for seeds that only open from certain directions |
