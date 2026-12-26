@@ -27,8 +27,6 @@ Coordinates are `x y z`. For a portal they are its middle, with `y` at the heigh
 | `-8560337101245623921` | Portal at -4 39 -4, 0 eyes | Portal at 4 42 -1, 1 eye. One of the turned strongholds has it exactly there |
 | `-9222572416879413560` | Portal should be at 2 24 1 | A library stands there. The turned stronghold has its portal room at x 58 to 73, z 42 to 52 instead (predicted, not visited) |
 
-So if you find another room where the portal should be, the world is corrupted.
+So if the portal isn't where it should be, the world is probably corrupted.
 
-Not tested on purpose yet: load a world with a warm ocean first and then a known seed without closing the game.
-
-The seeds in this repository are for **normal** worlds. Corrupted ones were not searched.
+The seeds in this repository are for **normal** worlds. Corrupted worlds may be searched in the future, with one list for each of the three other directions.
