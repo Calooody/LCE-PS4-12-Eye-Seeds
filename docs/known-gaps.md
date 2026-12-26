@@ -28,7 +28,7 @@ What is missing or not certain. If you want to continue this project, start here
 
 ## Not simulated
 
-Temples, ruins, shipwrecks, outposts and mansions close to the portal are not part of all checks.
+Temples, ruins, shipwrecks, outposts and mansions don't change the eyes themselves, because they are built after the stronghold. But one in a neighbour chunk can move the lakes and springs there, and that water can delete a stronghold room. This rare case is not part of all checks.
 
 ## Open questions
 
