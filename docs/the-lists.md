@@ -10,13 +10,18 @@ There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`
 
 343 random seeds were simulated with many loading orders: 304 always open, 35 sometimes, 4 never. On average open in about 96% of the tries.
 
-## Villages
+## Maybe
 
 | Rule | Meaning | Small | Medium | Large |
 |---|---|---:|---:|---:|
-| `village` | A village is in the way and the count still fits | 936,572 | 909,299 | 1,011,692 |
+| `lake` | Opens if a lake is made in the right order | 165,649 | 152,299 | 143,145 |
+| `spring` | Opens if water or lava from a spring deletes or changes the right part | 40,367,782 | 40,423,001 | 40,474,827 |
+| `many-cases` | So many possible cases that they were not all tried | 1,424,086 | 1,745,908 | 2,197,245 |
+| `lake-other` | A lake has another effect that could fit | 62,444 | 53,527 | 44,111 |
+| `very-unlikely` | A fitting case exists, but it is very unlikely | 1,153,039 | 1,141,491 | 1,153,045 |
+| **Total** | | **43,173,000** | **43,516,226** | **44,012,373** |
 
-167 random seeds were simulated: 16 always open, 95 sometimes, 56 never. On average open in about 28% of the tries.
+Most of these portals are closed. How many of them open was not measured.
 
 ## Unsure
 
@@ -49,15 +54,10 @@ It is not known for each seed which directions work.
 
 For all other rules here, the exact number of random rolls could not be worked out. How many of them open was not measured.
 
-## Maybe
+## Villages
 
 | Rule | Meaning | Small | Medium | Large |
 |---|---|---:|---:|---:|
-| `lake` | Opens if a lake is made in the right order | 165,649 | 152,299 | 143,145 |
-| `spring` | Opens if water or lava from a spring deletes or changes the right part | 40,367,782 | 40,423,001 | 40,474,827 |
-| `many-cases` | So many possible cases that they were not all tried | 1,424,086 | 1,745,908 | 2,197,245 |
-| `lake-other` | A lake has another effect that could fit | 62,444 | 53,527 | 44,111 |
-| `very-unlikely` | A fitting case exists, but it is very unlikely | 1,153,039 | 1,141,491 | 1,153,045 |
-| **Total** | | **43,173,000** | **43,516,226** | **44,012,373** |
+| `village` | A village is in the way and the count still fits | 936,572 | 909,299 | 1,011,692 |
 
-Most of these portals are closed. How many of them open was not measured.
+167 random seeds were simulated: 16 always open, 95 sometimes, 56 never. On average open in about 28% of the tries.

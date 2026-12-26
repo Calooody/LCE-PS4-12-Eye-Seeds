@@ -4,18 +4,18 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 
 **Only for PS4 1.95, Classic world size.** Other versions and consoles may give different results.
 
-| Biome scale | Main | Villages | Unsure | Maybe |
+| Biome scale | Main | Maybe | Unsure | Villages |
 |---|---:|---:|---:|---:|
-| Small | 24,021,705 | 936,572 | 30,624,443 | 43,173,000 |
-| Medium | 24,092,891 | 909,299 | 30,696,359 | 43,516,226 |
-| Large | 24,212,006 | 1,011,692 | 32,966,537 | 44,012,373 |
+| Small | 24,021,705 | 43,173,000 | 30,624,443 | 936,572 |
+| Medium | 24,092,891 | 43,516,226 | 30,696,359 | 909,299 |
+| Large | 24,212,006 | 44,012,373 | 32,966,537 | 1,011,692 |
 
 **Download the lists in [Releases](../../releases).**
 
 - **Main:** should be open. Of 343 random seeds, 89% opened every time, 10% sometimes and 1% never (simulated with many chunk loading orders).
-- **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10% opened every time, 57% sometimes and 34% never.
-- **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly.
 - **Maybe:** mostly closed. Only opens if a lake, a spring or something else near the portal changes it in the right way.
+- **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly.
+- **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10% opened every time, 57% sometimes and 34% never.
 
 ## Format
 
