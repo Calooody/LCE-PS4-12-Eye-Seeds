@@ -43,12 +43,9 @@ Parts of the search were compared with results of the game's own program:
 | Village pieces, height | 32,220 | 0 |
 | Chunks with caves and ravines, every block | 5,335 | 0 |
 
-## Against an older list
+## Against MC@Home's Wii U List
 
-A public Wii U list for Small biomes has 13,659,219 seeds, all with exactly 760 rolls.
-
-- The first stage was compared where it was finished at that time: 51,278 of 51,278 found.
-- Nine later cases were not kept. On all nine the first try for the stronghold fails, and the Wii U and the PS4 go on differently from there.
+51,278 seeds of MC@Home's Wii U list were compared with this search. The first stage found all of them. Nine were dropped later, because the PS4 places their stronghold differently than the Wii U.
 
 ## Rejected seeds
 
