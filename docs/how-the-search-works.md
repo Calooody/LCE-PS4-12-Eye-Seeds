@@ -19,11 +19,11 @@ There are 2^64 seeds, far too many to try one by one. The search goes backwards:
 
 ## Levels
 
-The levels only sort the work. Nothing is thrown away between them.
+A portal is open when the game uses exactly the right number of random rolls before it places the eyes. The levels say how easily a seed can reach that number. They only sort the work, nothing is thrown away between them.
 
-- **Level 0:** no mineshaft trouble, and the number of rolls is exactly what the known caves give.
-- **Level 1 and 2:** a mineshaft, a deleted room or an unusual cave has to help.
-- **Level 3:** everything that is left. It adds very little and was not searched.
+- **Level 0:** the stronghold rooms and the known caves give exactly the right number. No mineshaft is in the way.
+- **Level 1 and 2:** the number only fits if a mineshaft, a deleted room or an unusual cave changes it. Level 2 has the less likely cases.
+- **Level 3:** the number should be impossible with the rooms, mineshafts, caves and water that are known. It could only fit if something unusual happens, for example a lake, a spring or a dungeon in a neighbour chunk. Very few open portals are expected here, so it was not searched.
 
 In a test with 25,425 portal chunks of simulated worlds, 98.9 % were level 0 and none was missed.
 
