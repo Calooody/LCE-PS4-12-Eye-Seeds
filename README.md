@@ -12,7 +12,7 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 
 **Download the lists in [Releases](../../releases).**
 
-- **Main:** should be open. Of 343 random seeds, 89% opened every time, 10% sometimes and 1% never (simulated with many chunk loading orders).
+- **Main:** should be open. Of 343 random seeds, 89% opened every time, 10% sometimes and 1% never (simulated with many chunk loading orders). The usual reason is water from a nearby chunk that deletes a stronghold room ([why it changes](docs/loading-order.md)).
 - **Maybe:** mostly closed. Only opens if a lake, a spring or something else near the portal changes it in the right way.
 - **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly.
 - **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10% opened every time, 57% sometimes and 34% never.
