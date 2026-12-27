@@ -21,7 +21,15 @@ There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`
 | `very-unlikely` | A fitting case exists, but it is very unlikely | 1,153,039 | 1,141,491 | 1,153,045 |
 | **Total** | | **43,173,000** | **43,516,226** | **44,012,373** |
 
-Most of these portals are closed. How many of them open was not measured.
+Most of these portals are closed. 136 random `lake` and `spring` seeds near the spawn were simulated in 25 worlds each:
+
+| Result | Seeds |
+|---|---:|
+| Always open | 1 (about 1%) |
+| Sometimes open | 20 (about 15%) |
+| Never open | 115 (about 85%) |
+
+Seeds far from the spawn and the other three rules were not measured.
 
 ## Unsure
 
