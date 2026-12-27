@@ -13,6 +13,7 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 **Download the lists in [Releases](../../releases).**
 
 - **Main:** should be open. Of 343 random seeds, 89% opened every time, 10% sometimes and 1% never (simulated with many chunk loading orders). The usual reason is water from a nearby chunk that deletes a stronghold room ([why it changes](docs/loading-order.md)).
+- **Main with spawns:** the same seeds as Main, plus the spawn point and its distance to the portal.
 - **Maybe:** mostly closed. Of 136 random lake and spring seeds near the spawn, about 1% opened every time, 15% sometimes and 85% never. Only opens if a lake, a spring or something else near the portal changes it in the right way.
 - **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly. The [first two rules](docs/the-lists.md#unsure) open from at least one direction in about 92% of 159 simulated seeds. The other rules were not measured.
 - **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10% opened every time, 57% sometimes and 34% never.
@@ -21,7 +22,11 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 
 **Columns:** `seed,x,y,z,rule`
 
+**Main with spawns:** `seed,x,y,z,rule,spawnx,spawnz,distance`
+
 `x y z` is the middle of the portal, `y` is the height of the frames, `rule` says [why the seed is in the list](docs/the-lists.md).
+
+`spawnx spawnz` is the spawn point. You appear up to 10 blocks away from it in each direction. `distance` is the straight line from there to the middle of the portal, without the height.
 
 Example from the Small list: `-7778321126543051295,45,29,-59,usually-open`. Go to x 45, z -59 and dig down to about y 29. You should see an open portal with all 12 eyes.
 

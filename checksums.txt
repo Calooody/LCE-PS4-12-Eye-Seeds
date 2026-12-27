@@ -1,6 +1,9 @@
 c1352c60b9c5af8c596f3e64951a50b9cd30fa190a1c15c4baeb9ce42df3d395 *ps4-1.95-classic-main-large.zip
 112cef7168e42e34af85ed53c250de22657760e4b26a1a5508b3078d36b2f0a4 *ps4-1.95-classic-main-medium.zip
 6b80bd7ab69e007b02ade0f58e3e53ea9eda11687679a991247010cdf3c63b9b *ps4-1.95-classic-main-small.zip
+04fa78f5c7af6e4282d0ae9fb2044fb712c6c9b5aa1b99725edd85d1073226a8 *ps4-1.95-classic-main-spawns-large.zip
+c46245a6c643ebd22fd5e8cb116406665419f2bc787536d75d682962d6cbaf60 *ps4-1.95-classic-main-spawns-medium.zip
+f808c17d8ab90399f5258174e1e637b4e1e33e3bcffa1b1e622893b9d4b2a0d2 *ps4-1.95-classic-main-spawns-small.zip
 a1808de14337d662a2506d1b2833617bd046ebb56dfb5ad433b079b30f395338 *ps4-1.95-classic-maybe-large.zip
 dc3aa0069a4b5fc60b8351754d192dae3eff7f8b6c1e72811298c98f500099f1 *ps4-1.95-classic-maybe-medium.zip
 74b88cdb526d3a8679b32f1fc1ddc4209a6638b0fa9f89b833919f3c870da357 *ps4-1.95-classic-maybe-small.zip

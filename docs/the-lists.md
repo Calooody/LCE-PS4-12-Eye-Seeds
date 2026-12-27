@@ -1,6 +1,6 @@
 # The lists
 
-There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`. The `rule` says why the seed is in its list.
+There are 12 files, one per list and biome scale, and 3 more for [Main with spawns](#main-with-spawns). Each line is `seed,x,y,z,rule`. The `rule` says why the seed is in its list.
 
 ## Main
 
@@ -9,6 +9,14 @@ There are 12 files, one per list and biome scale. Each line is `seed,x,y,z,rule`
 | `usually-open` | The simple count opens it. **Not a promise** | 24,021,705 | 24,092,891 | 24,212,006 |
 
 343 random seeds were simulated with many loading orders: 304 always open, 35 sometimes, 4 never. On average open in about 96% of the tries.
+
+### Main with spawns
+
+The same seeds in the same order as Main, with 3 more columns: `spawnx,spawnz,distance`.
+
+Example from the Small list: `-7778321126543051295,45,29,-59,usually-open,-132,256,361.3`. The spawn point is x -132, z 256, about 361 blocks from the portal.
+
+The spawn points are calculated, not tested in the game. Trees and lakes can move a spawn point, so 637,579 worlds were checked for that, and 4,876 spawn points changed. Temples, shipwrecks and some other buildings were not checked.
 
 ## Maybe
 
