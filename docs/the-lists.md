@@ -58,17 +58,29 @@ Seeds far from the spawn and the other three rules were not measured.
 | `village-plants-many` | The same with many possible cases | 5,136,959 | 5,150,353 | 5,667,540 |
 | **Total** | | **30,624,443** | **30,696,359** | **32,966,537** |
 
-**The first four rules are the best ones here** (3,466,782 seeds). They can really open, but not every time: it depends on which chunk loads first, so on the way you come, or on luck near the spawn. 159 seeds with the first two rules were simulated from 8 directions:
+### How often they open
 
-| Result | Seeds |
-|---|---:|
-| Open from some directions | 145 (91%) |
-| Open from all 8 | 2 (1%) |
-| Open from none of the 8 | 12 (8%) |
+600 random seeds of each rule were simulated, from 32 directions, or in 25 different worlds if the portal is near the spawn.
 
-It is not known for each seed which directions work.
+| Rule | Always | Sometimes | Never | Average open tries |
+|---|---:|---:|---:|---:|
+| `portal-chunk-first` | 7% | 82% | 11% | 44% |
+| `water-removes-room` | 1% | 75% | 24% | 37% |
+| `village-portal-chunk-first` | 0.3% | 52% | 48% | 8% |
+| `village-water` | 0% | 11% | 89% | 3% |
+| `village-plants-few` | 0% | 5% | 95% | 0.8% |
+| `village-decoration` | 0.5% | 4% | 96% | 2% |
+| `mineshaft-nearby` | 0% | 2% | 98% | 0.8% |
+| `village-plants-many` | 0.2% | 2% | 98% | 0.3% |
+| `not-confirmed` | 0% | 0.6% | 99.4% | 0.2% |
+| `iceberg-nearby` | 0% | 0.2% | 99.8% | less than 0.1% |
+| `village-iceberg` | 0% | 0.2% | 99.8% | less than 0.1% |
+| `village-building-near` | 0% | 0.2% | 99.8% | 0.1% |
+| `village-mineshaft` | 0% | 0% | 100% (0 of 600 opened) | 0% |
 
-For all other rules here, the exact number of random rolls could not be worked out. How many of them open was not measured.
+**The first two rules are the best ones here.** About 83% of their seeds open from at least one direction. It is not known for each seed which directions work.
+
+Simulated, not tested in the game. The numbers for the rarest rules are rough, because only a few seeds opened.
 
 ## Villages
 
