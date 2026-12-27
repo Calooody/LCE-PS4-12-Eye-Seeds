@@ -10,7 +10,7 @@ The stronghold uses the list once, for the direction of its first staircase (`0x
 
 ## What that means
 
-- Each seed normally has the usual stronghold and **3 other ones**.
+- Each seed normally has the usual stronghold and **at least 3 other ones**.
 - Corruption belongs to the world, not to the seed. A new world after a restart is normal again.
 - A seed with a warm ocean near the spawn can corrupt itself.
 
@@ -29,4 +29,4 @@ Coordinates are `x y z`. For a portal they are its middle, with `y` at the heigh
 
 So if the portal isn't where it should be, the world is probably corrupted.
 
-The seeds in this repository are for **normal** worlds. Corrupted worlds may be searched in the future, with one list for each of the three other directions.
+The seeds in this repository are for **normal** worlds. Corrupted worlds may be searched in the future.
