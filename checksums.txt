@@ -1,3 +1,7 @@
+267882c638c0ab6f3c51a94caaf0dee2147b869ae273581e2d1f33e87324530e *ps4-1.95-classic-corruption-main-large.7z
+92ecc5dbcb92d1f47eaf47217d1bfcb0e4669e29315410e7017434c2645c61f8 *ps4-1.95-classic-corruption-main-medium.7z
+af86b29ecdffa6b0fb161bfe8fde04edde9273e69f20c01086722d4934195b84 *ps4-1.95-classic-corruption-main-small.7z
+b8a4ac91290d5f09c384febff5f4f9f8565f63d2cf892ca9df9dca00e555c41f *ps4-1.95-classic-corruption-unsure.zip
 c1352c60b9c5af8c596f3e64951a50b9cd30fa190a1c15c4baeb9ce42df3d395 *ps4-1.95-classic-main-large.zip
 112cef7168e42e34af85ed53c250de22657760e4b26a1a5508b3078d36b2f0a4 *ps4-1.95-classic-main-medium.zip
 6b80bd7ab69e007b02ade0f58e3e53ea9eda11687679a991247010cdf3c63b9b *ps4-1.95-classic-main-small.zip

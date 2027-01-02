@@ -18,6 +18,10 @@ The stronghold uses the list once, for the direction of its first staircase (`0x
 
 Close the game completely and start it again before you make the world.
 
+## How to use it
+
+If you corrupt a world on purpose with a known seed, you always get the same other stronghold. See [corruption seeds](corruption-seeds.md).
+
 ## Evidence
 
 Coordinates are `x y z`. For a portal they are its middle, with `y` at the height of the frames. Use Classic size and a freshly started game.
@@ -29,4 +33,4 @@ Coordinates are `x y z`. For a portal they are its middle, with `y` at the heigh
 
 So if the portal isn't where it should be, the world is probably corrupted.
 
-The seeds in this repository are for **normal** worlds. Corrupted worlds may be searched in the future.
+The normal lists are for **normal** worlds. For corrupted worlds there are [separate lists](corruption-seeds.md).

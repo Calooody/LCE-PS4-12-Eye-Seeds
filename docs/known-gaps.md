@@ -19,12 +19,25 @@ What is missing or not certain. If you want to continue this project, start here
 | Seeds that open only from certain directions | Partly in the unsure and maybe lists. The rest needs a check with a wider area and more directions |
 | A neighbour chunk changes a single block in a room wall, for example with a mushroom or a dungeon | Rare: 2 of 39,535 rejected candidates in a test. |
 | Chain reactions over several chunks | Rare: 1 of 24,000 rejected level 2 candidates in a test. Example: `-1476372173297425` (Medium). Water deletes rooms in one chunk, that changes the random numbers of the next chunk, and a new spring there deletes another room. It opened in 1 of 4 test orders, but in none of 32 simulated straight ways to the portal |
-| Corrupted worlds | At least 3 other strongholds per seed. Probably as many open portals as in the normal lists, for each of the 3 |
 | Level 3 | Very few seeds for a lot of work |
 | More than 6,000 rolls before the eyes | Extremely rare |
 | Villages changed by an ocean or mountain | About 6% of all village seeds. The lower 48 bits of the seed can't show them, so they need another search |
 | Level 2 of the village seeds | Not measured |
 | Village together with a spring, lake or dungeon | Not measured |
+
+## Corruption lists
+
+The [corruption lists](corruption-seeds.md) cover level 0 and 1 to 5,000 rolls before the eyes. Not searched:
+
+| What | How much |
+|---|---|
+| Levels 1 and 2 (rare caves and mineshafts) | About 2% more seeds |
+| Villages in the way | Not measured |
+| A lake or spring of a neighbour chunk that deletes a room | In a test 4 of 315 rejected strongholds opened this way in some loading orders |
+| More than 5,000 rolls before the eyes | For level 0 probably none |
+| Level 3 | Not measured |
+
+Seeds with their own warm ocean near the spawn are not marked.
 
 ## Not simulated
 

@@ -18,6 +18,12 @@ Seeds for **Minecraft: PlayStation 4 Edition 1.95** (Legacy Console Edition) whe
 - **Unsure:** can be open, but it depends on the way you come, or on something that could not be counted exactly. The [first two rules](docs/the-lists.md#unsure) open from at least one direction in about 83% of 1,200 simulated seeds. The other rules open [much less often](docs/the-lists.md#how-often-they-open).
 - **Villages:** the count fits, but a village is in the way. Of 167 random seeds, 10% opened every time, 57% sometimes and 34% never.
 
+### Corruption lists
+
+Seeds with an open 12 eye portal in a **corrupted** world. You load one of 23 corruption seeds first, then the seed from the list. About 105 million lines per biome scale, with spawn points. Simulated, not tested in the game.
+
+[How to use them](docs/corruption-seeds.md) · [Download](../../releases/tag/corruption-lists)
+
 ## Format
 
 **Columns:** `seed,x,y,z,rule`
@@ -41,10 +47,10 @@ Restart the game before you make the world. A warm ocean in a world you played b
 | **Lakes and springs** | Level 0 and most of level 1 | Level 2 (very roughly 1.9 million more seeds for "maybe") and a leftover group of [late cases](docs/known-gaps.md) |
 | **Villages** | Portals with a village in the way | Villages changed by an ocean or mountain (about 6% of the village seeds), level 2 of the villages, village together with a lake or spring |
 | **Loading order** | Part of the seeds that depend on it, in unsure and maybe | A complete search for seeds that only open from certain directions |
-| **Corrupted worlds** | None | All of them |
+| **Corrupted worlds** | Level 0, 1 to 5,000 rolls, in [separate lists](docs/corruption-seeds.md) | Levels 1 and 2, villages, lakes and springs |
 
 ## Details
 
-[The lists](docs/the-lists.md) · [Known gaps](docs/known-gaps.md) · [Tests](docs/tests.md) · [How the search works](docs/how-the-search-works.md) · [Game rules](docs/game-rules.md) · [Loading order](docs/loading-order.md) · [Corrupted worlds](docs/corrupted-worlds.md) · [Ruled out](docs/ruled-out.md)
+[The lists](docs/the-lists.md) · [Known gaps](docs/known-gaps.md) · [Tests](docs/tests.md) · [How the search works](docs/how-the-search-works.md) · [Game rules](docs/game-rules.md) · [Loading order](docs/loading-order.md) · [Corrupted worlds](docs/corrupted-worlds.md) · [Corruption seeds](docs/corruption-seeds.md) · [Ruled out](docs/ruled-out.md)
 
 Parts of the search use the open source library Seedra.
